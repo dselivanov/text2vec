@@ -44,8 +44,8 @@ test_that("rbind_dgTMatrix ", {
   dtm1 = create_dtm(it1, hash_vectorizer(2**8), "TsparseMatrix")
   it2 = itoken(movie_review$review[11:20], ids = movie_review$id[11:20], progressbar = FALSE)
   dtm2 = create_dtm(it2, hash_vectorizer(2**8), "TsparseMatrix")
-  expect_equal(Matrix::uniqTsparse(text2vec:::rbind_dgTMatrix(dtm1, dtm2)),
-               Matrix::uniqTsparse(dtm))
+  expect_equal(Matrix::asUniqueT(text2vec:::rbind_dgTMatrix(dtm1, dtm2)),
+               Matrix::asUniqueT(dtm))
 })
 test_that("as.lda_c ", {
   K = 100

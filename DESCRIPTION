@@ -21,7 +21,7 @@ Depends:
     R (>= 3.6.0),
     methods
 Imports:
-    Matrix (>= 1.5-2),
+    Matrix (>= 1.6-2),
     Rcpp (>= 1.0.3),
     R6 (>= 2.3.0), 
     data.table(>= 1.9.6),
